@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+char* slice(char st[], int a, int b) {
+    st[b] = '\0';     // End the original string at index b
+    return &st[a];    // Return address of starting character
+}
+
+int main() {
+    char st[] = "Ayush Ojha";
+
+    printf("%s", alice(st, 1, 4));
+
+    return 0;
+}
